@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DRIVIO  | Prémiová taxi služba</title>
+    <meta
+      name="description"
+      content="Rezervujte spoľahlivé taxi pre transfery na letisko, jazdy po meste a hodinové cesty."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <a class="brand" href="#">DRIVIO</a>
+        <ul class="nav-links">
+          <li><a href="#services">Služby</a></li>
+          <li><a href="#about">O nás</a></li>
+          <li><a href="#booking">Rezervovať</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-copy">
+          <p class="badge">Rýchli • Bezpeční • Spoľahliví</p>
+          <h1>Zarezervujte si jazdu za pár minút.</h1>
+          <p>
+            Transfery na letisko, jazdy po meste a hodinové rezervácie s profesionálnymi
+            vodičmi a transparentnými cenami.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#booking">Rezervovať teraz</a>
+            <a class="btn secondary" href="#services">Prezrieť služby</a>
+          </div>
+        </div>
+
+        <div class="hero-card" id="booking">
+          <h2>Rezervujte taxi</h2>
+          <form id="booking-form">
+            <label>
+              Vyzdvihnutie
+              <input type="text" name="pickup" placeholder="Zadajte miesto odchodu" required />
+            </label>
+            <label>
+              Cieľ
+              <input type="text" name="destination" placeholder="Zadajte cieľ" required />
+            </label>
+            <label>
+              Typ jazdy
+              <select name="rideType">
+                <option>Ekonomická</option>
+                <option>Business</option>
+                <option>Na letisko</option>
+              </select>
+            </label>
+            <button type="submit" class="btn primary full">Požiadať o jazdu</button>
+          </form>
+          <p id="form-message" class="form-message" aria-live="polite"></p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="services">
+        <div class="section-heading">
+          <p class="badge">Prečo nás zákazníci volia</p>
+          <h2>Cestujte podľa svojho</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Transfery na letisko</h3>
+            <p>Presné vyzdvihnutia so sledovaním letu a možnosťou stretnutia pri odchode.</p>
+          </article>
+          <article class="card">
+            <h3>Jazdy po meste</h3>
+            <p>Rýchle lokálne cesty za prácou, nákupom alebo na večerné plány.</p>
+          </article>
+          <article class="card">
+            <h3>Hodinové rezervácie</h3>
+            <p>Ideálne pre nákupy, prehliadky a cesty s viacerými zastávkami.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div>
+          <p class="badge">O DRIVIO</p>
+          <h2>V komforte s dôveryhodnými vodičmi.</h2>
+          <p>
+            Naším cieľom je, aby bola každá cesta plynulá, dostupná a bezpečná. Kombinujeme
+            moderné rezervácie s spoľahlivými miestnymi vodičmi.
+          </p>
+        </div>
+        <div class="stats">
+          <div>
+            <strong>24/7</strong>
+            <span>Podpora</span>
+          </div>
+          <div>
+            <strong>4.9/5</strong>
+            <span>Hodnotenie služieb</span>
+          </div>
+          <div>
+            <strong>100+</strong>
+            <span>Partnerské mestá</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026  DRIVIO. Všetky práva vyhradené.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
